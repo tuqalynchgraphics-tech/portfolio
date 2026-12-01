@@ -18,7 +18,7 @@ MAXW = 2000
 # browsers that already fetched the old bytes at that exact path keep
 # serving them from cache instead of the replacement. Also drives the
 # style.css/main.js cache-busting query strings.
-VERSION = "130"
+VERSION = "131"
 
 _dims_cache = {}
 
@@ -162,6 +162,8 @@ PROJECTS = [
    ("note", "“We don't believe in one-size-fits-all automation.”"),
    R(["andromeda-lockup-light.png", "andromeda-lockup-dark.png"],
      "Wordmark lockup, light and dark", cols=2),
+   R(["assets/video/andromeda/tv-inside.mp4", "assets/video/andromeda/tv-outside.mp4"],
+     "TV screen films, inside and outside", cols=2, mobile_cols=1),
    R(["andromeda-poster.jpg", "andromeda-event-screen.jpg"],
      "In the wild: a poster and an event screen", cols=2, mobile_cols=1),
    R(["andromeda-type-display.png", "andromeda-type-text.png"],
